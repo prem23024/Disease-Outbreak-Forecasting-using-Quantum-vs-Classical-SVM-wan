@@ -1,0 +1,30 @@
+{
+    "Classical_SVM_RBF": {
+        "accuracy": 0.7402597402597403,
+        "precision": 0.6521739130434783,
+        "recall": 0.5555555555555556,
+        "f1_score": 0.6,
+        "training_time": 0.02105259895324707
+    },
+    "QSVM_ZZ": {
+        "accuracy": 0.6493506493506493,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "training_time": 686.7101577917734
+    },
+    "QSVM_Z": {
+        "accuracy": 0.6363636363636364,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "training_time": 686.7101577917734
+    },
+    "QSVM_PAULI": {
+        "accuracy": 0.6558441558441559,
+        "precision": 0.52,
+        "recall": 0.24074074074074073,
+        "f1_score": 0.3291139240506329,
+        "training_time": 686.7101577917734
+    }
+}
